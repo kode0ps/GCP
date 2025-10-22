@@ -1,2 +1,2 @@
 # GCP
-GCP Clouf
+GCP Cloud
